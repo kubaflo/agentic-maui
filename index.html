@@ -3,7 +3,7 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>.NET MAUI: AI assistance is the default</title>
+    <title>Agentic .NET MAUI: before, after and now</title>
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
     <link href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;600;700;800&family=IBM+Plex+Mono:wght@400;600&display=swap" rel="stylesheet">
@@ -998,6 +998,21 @@
             .bar-fill span, .horizontal-fill span { opacity: 1 !important; }
             .chart-data { display: none; }
         }
+        .bna-grid { display: grid; grid-template-columns: 170px repeat(3, 1fr); gap: 14px 18px; align-items: stretch; margin-top: 6px; }
+        .bna-grid .bna-head { font-weight: 800; font-size: 15px; letter-spacing: .08em; text-transform: uppercase; color: var(--text-muted); text-align: center; }
+        .bna-grid .bna-head small { display: block; font-weight: 600; letter-spacing: 0; text-transform: none; font-size: 13px; }
+        .bna-grid .bna-label { font-weight: 800; font-size: 19px; display: flex; align-items: center; color: var(--text-main); }
+        .bna-cell { background: var(--bg-subtle); border: 1px solid var(--border-light); border-radius: 10px; padding: 14px 10px; text-align: center; }
+        .bna-cell strong { display: block; font-size: 46px; line-height: 1.05; color: var(--brand-purple); }
+        .bna-cell span { font-size: 14px; color: var(--text-muted); }
+        .bna-cell.now { background: var(--brand-purple); border-color: var(--brand-purple); }
+        .bna-cell.now strong, .bna-cell.now span { color: #fff; }
+        .how-measured { margin-top: 16px; font-size: 13px; line-height: 1.45; color: var(--text-muted); border-left: 3px solid var(--brand-lavender); padding-left: 10px; }
+        .how-measured b { color: var(--text-main); }
+        #monthly-merges-all-branches .history-svg, #open-pr-history .history-svg { max-height: 285px; }
+        #open-pr-history .takeaway { margin-top: 6px; padding-top: 10px; padding-bottom: 10px; }
+        .stack-legend { display: flex; gap: 22px; font-size: 14px; font-weight: 700; margin-bottom: 4px; }
+        .stack-legend span::before { content: ""; display: inline-block; width: 12px; height: 12px; border-radius: 3px; margin-right: 6px; vertical-align: -1px; background: var(--swatch); }
     </style>
 </head>
 <body class="mode-scroll">
@@ -1009,7 +1024,7 @@
         <button class="deck-btn" id="btn-prev"><i class="fa-solid fa-chevron-left"></i> Prev</button>
         <span id="slide-indicator" aria-live="polite" style="font-weight: 600; font-size: 14px; color: var(--text-muted);"></span>
         <button class="deck-btn" id="btn-next">Next <i class="fa-solid fa-chevron-right"></i></button>
-        <a class="deck-btn" href="#evidence" id="btn-evidence">Evidence / Oct update</a>
+        <a class="deck-btn" href="#transition-summary" id="btn-evidence">Before / after / now</a>
         <a class="deck-btn" href="#historical-growth">2023–2026 comparison</a>
         <a class="deck-btn" href="#workflow" id="btn-workflow">Workflow</a>
         <a class="deck-btn" href="#methodology" id="btn-sources">Optional appendix / sources</a>
@@ -1031,13 +1046,13 @@
             <div class="content-area">
                 <div class="two-column" style="align-items: center; gap: 40px; height: 100%;">
                     <div>
-                        <div class="eyebrow">University talk / 06 Oct 2026</div>
+                        <div class="eyebrow">Agentic MAUI / data refreshed 07 Dec 2026</div>
                         <h1 style="font-size: 56px; color: var(--brand-purple); margin-bottom: 15px;">.NET MAUI</h1>
                         <h2 style="font-size: 32px; margin-bottom: 25px; font-weight: 400; color: var(--text-muted); line-height: 1.3;">
                             AI assistance is the default.<br>Human ownership stays.
                         </h2>
                         <p style="font-size: 18px; margin-bottom: 40px; color: var(--text-muted);">
-                            A practical open-source story, revisited since May.<br>
+                            A practical open-source story: before, after and now.<br>
                             Everyday AI assistance. More community contributions.
                         </p>
                         
@@ -1062,8 +1077,43 @@
                 </div>
             </div>
             <div class="branding-footer">
-                <span>OCTOBER 6, 2026</span>
+                <span>DECEMBER 7, 2026</span>
             </div>
+        </div>
+
+
+        <div class="slide-container evidence-slide" id="transition-summary">
+            <div class="eyebrow">The AI transition in two numbers / all target branches</div>
+            <h2 class="slide-title">Before → after → now.</h2>
+            <div class="content-area">
+                <div class="bna-grid" role="table" aria-label="Before, after and now: merged PRs per month and open PRs">
+                    <div></div>
+                    <div class="bna-head">Before<small>2025 – Feb 2026</small></div>
+                    <div class="bna-head">After<small>Jun–Oct 2026</small></div>
+                    <div class="bna-head">Now<small>Nov 2026 · 07 Dec</small></div>
+                    <div class="bna-label">PRs merged per month</div>
+                    <div class="bna-cell"><strong>178</strong><span>2025 monthly average</span></div>
+                    <div class="bna-cell"><strong>296</strong><span>monthly average · 1.7×</span></div>
+                    <div class="bna-cell now"><strong>588</strong><span>in November · 3.3×</span></div>
+                    <div class="bna-label">Open PRs waiting</div>
+                    <div class="bna-cell"><strong>628</strong><span>peak · end of Feb 2026</span></div>
+                    <div class="bna-cell"><strong>67</strong><span>end of Sep 2026 · −89%</span></div>
+                    <div class="bna-cell now"><strong>75</strong><span>open today · 49 are drafts</span></div>
+                </div>
+                <p class="how-measured"><b>How measured.</b> Public GitHub data for dotnet/maui, collected 07 Dec 2026. <b>Merged</b>: GitHub search <code>is:pr is:merged merged:&lt;month&gt;</code>, UTC calendar months, <b>every target branch</b> (main, net11, inflight/*, candidate/*, release/*) — e.g. Nov 2026 = 246 into main + 342 into other branches (241 candidate/*, 46 net11, 24 release/*, 6 inflight/*, 25 other). Averages: 2,135 merges ÷ 12 months (2025); 1,482 ÷ 5 (Jun–Oct 2026). <b>Open</b>: PRs open at 00:00 UTC on the 1st of the next month, reconstructed from creation/close/merge/reopen history of 7,529 PRs; drafts included. "Now" = live count 07 Dec 2026, 10:52 UTC. Peak is Feb 2026 because the backlog kept growing through 2025 (590 at end of Dec 2025). Measured outcomes, not causal attribution.</p>
+            </div>
+            <div class="branding-footer"><a href="evidence/maui-monthly-pr-counts-2026-12-07.json" download>MONTHLY COUNTS JSON</a><a href="evidence/maui-open-pr-stock-2026-12-07.json" download>OPEN-PR STOCK JSON</a><a href="#monthly-merges-all-branches">Month by month</a></div>
+        </div>
+
+        <div class="slide-container evidence-slide" id="monthly-merges-all-branches">
+            <div class="eyebrow">Merged PRs per month / Jan 2025–Nov 2026 / all target branches</div>
+            <h2 class="slide-title">Every month since June beats every month of 2025.</h2>
+            <div class="content-area">
+                <div class="stack-legend"><span style="--swatch: var(--brand-purple)">Merged into main</span><span style="--swatch: #B9A6EE">Merged into every other branch (net9.0/net10.0/net11, inflight, candidate, release…)</span></div>
+                <svg class="history-svg" id="monthly-merges-svg" viewBox="0 0 1080 330" role="img"></svg>
+                <p class="how-measured"><b>How measured.</b> GitHub search counts per UTC month by merge date: <code>repo:dotnet/maui is:pr is:merged merged:&lt;month&gt;</code> (all branches, all authors); main adds <code>base:main</code>. Before .NET 11 most work merged into net9.0/net10.0 dev branches, so main alone understates throughput. Nov 2026 other-branch merges (342): 241 candidate/*, 46 net11, 24 release/*, 6 inflight/*, 25 other. Collected 07 Dec 2026. ≈99% AI-assisted is a maintainer estimate.</p>
+            </div>
+            <div class="branding-footer"><a href="evidence/maui-monthly-pr-counts-2026-12-07.json" download>MONTHLY COUNTS JSON · 07 DEC 2026</a><a href="evidence/collect_maui_monthly_counts.py" download>Collector script</a></div>
         </div>
 
         <div class="slide-container evidence-slide" id="slide2">
@@ -1958,20 +2008,20 @@
             <div class="eyebrow">Current open-PR queue / work remaining</div>
             <h2 class="slide-title">The queue—not the historical activity.</h2>
             <div class="content-area result-layout">
-                <div><div class="adoption-number" id="current-open-count">72</div><p class="evidence-lead">PRs currently open</p></div>
-                <div class="comparison-panel"><h3>57 drafts · 15 non-drafts</h3><p>The actual remaining queue.<br>Not every open PR needs a new review.</p></div>
+                <div><div class="adoption-number" id="current-open-count">75</div><p class="evidence-lead">PRs currently open</p></div>
+                <div class="comparison-panel"><h3>49 drafts · 26 non-drafts</h3><p>The actual remaining queue.<br>Not every open PR needs a new review.</p></div>
             </div>
-            <div class="branding-footer"><span id="current-open-date">05 OCT 2026 · 17:32:56 UTC · NOT OCTOBER MONTH-END</span><a href="#open-pr-history">Month-end queue history</a><a href="#credit-grids">Historical coding-credit detail</a></div>
+            <div class="branding-footer"><span id="current-open-date">07 DEC 2026 · 10:52 UTC · ALL TARGET BRANCHES · DRAFTS INCLUDED</span><a href="#open-pr-history">Month-end queue history</a><a href="#credit-grids">Historical coding-credit detail</a></div>
         </div>
         <div class="slide-container evidence-slide" id="open-pr-history">
-            <div class="eyebrow">Open-PR stock / Jan 2024–Sep 2026</div>
+            <div class="eyebrow">Open-PR stock / Jan 2024–Nov 2026</div>
             <h2 class="slide-title">How much work was still open?</h2>
             <div class="content-area">
                 <svg class="history-svg" id="open-pr-history-svg" viewBox="0 0 1080 330" role="img" aria-label="Month-end open PR stock from January 2024 through September 2026"></svg>
-                <p class="takeaway">621 → 68 · 89% smaller than the February 2026 peak.</p>
-                <p class="source-note">Reconstructed month-end UTC stock; close/reopen/merge history included. Queue reduction is measured; AI's causal contribution is not.</p>
+                <p class="takeaway">628 → 75 · 88% smaller than the February 2026 peak.</p>
+                <p class="how-measured"><b>How measured.</b> PRs open at each month-end (UTC, all branches, drafts included), rebuilt from every PR's create/close/merge/reopen events via GitHub GraphQL. 2025–26 rebuilt 07 Dec 2026 (7,529 PRs); 2024 from the 05 Oct rebuild. Not causal attribution.</p>
             </div>
-            <div class="branding-footer"><span>JAN 2024–SEP 2026 · CURRENT OCTOBER SNAPSHOT SEPARATE</span><a href="#stock-exact-tables">Exact counts / reconstruction</a><a href="#coding-share">Current queue</a></div>
+            <div class="branding-footer"><span>JAN 2024–NOV 2026 · 2025–26 RECONSTRUCTED 07 DEC 2026</span><a href="#stock-exact-tables">Exact counts / reconstruction</a><a href="#coding-share">Current queue</a></div>
         </div>
         <div class="slide-container evidence-slide appendix" id="coding-credit-detail">
             <div class="eyebrow">Separate measures / coding credit and open-PR stock</div>
@@ -1988,7 +2038,7 @@
                 </section>
                 <section id="stock-exact-tables" aria-label="Exact month-end queue counts" hidden>
                     <div class="comparison-grid stock-table-grid"><table class="data-table"><caption>2024 month-end open stock</caption><thead><tr><th scope="col">Month</th><th scope="col">Open PRs</th></tr></thead><tbody id="stock-table-2024"></tbody></table><table class="data-table"><caption>2025 month-end open stock</caption><thead><tr><th scope="col">Month</th><th scope="col">Open PRs</th></tr></thead><tbody id="stock-table-2025"></tbody></table><table class="data-table"><caption>2026 month-end open stock</caption><thead><tr><th scope="col">Month</th><th scope="col">Open PRs</th></tr></thead><tbody id="stock-table-2026"></tbody></table></div>
-                    <p class="source-note">Sep 2024/25/26: 233 / 489 / 68. Current 05 Oct: 72 (57 drafts). Reconstruction: 8,410 paginated records, 130 close/reopen/merge histories; inaccessible records unavailable. Not opened-minus-merged, current survivors or causal AI impact.</p>
+                    <p class="source-note">Nov 2024/25/26: 316 / 567 / 75. Current 07 Dec: 75 (49 drafts). 2024 values from the 05 Oct reconstruction; 2025–26 re-reconstructed 07 Dec (reopen histories since October move some months slightly). Reconstruction: 8,410 paginated records, 130 close/reopen/merge histories; inaccessible records unavailable. Not opened-minus-merged, current survivors or causal AI impact.</p>
                     <p class="source-note"><a href="evidence/maui-open-pr-history-2024-2026-10-05.json" download>2024–2026 history JSON</a> · <a href="evidence/collect_maui_backlog_history.py" download>Extension collector</a> · <a href="evidence/maui-open-pr-stock-2026-10-05.json" download>Original 21-month archive</a> · <a href="evidence/collect_maui_backlog_evidence.py" download>Seed collector</a>. Refreshed 05 Oct 2026, 17:32:56 UTC.</p>
                     <p class="source-note"><a href="evidence/maui-year-comparisons-2026-10-05.json" download>Derived three-year comparisons / definitions</a> · <a href="evidence/collect_maui_year_comparisons.py" download>Comparison generator</a>.</p>
                 </section>
@@ -2152,8 +2202,11 @@
     <script type="application/json" id="three-year-comparison-data">
     {"years":[2024,2025,2026],"metrics":[{"id":"compare-merges","values":[1327,1628,2350],"maximum":2500,"unit":"merged PRs"},{"id":"compare-community","values":[198,542,1139],"maximum":1200,"unit":"community-labeled merges"},{"id":"compare-community-speed","values":[11.600,12.211,9.067],"maximum":13,"unit":"days"},{"id":"compare-closures","values":[373,585,898],"maximum":1000,"unit":"closed without merging"},{"id":"compare-decisions","values":[1700,2213,3248],"maximum":3500,"unit":"terminal decisions"},{"id":"compare-backlog","values":[233,489,68],"maximum":500,"unit":"September month-end open PRs"}]}
     </script>
+    <script type="application/json" id="monthly-merge-data">
+    {"months":["2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11"],"main":[121,147,83,51,48,58,37,41,42,43,133,49,89,75,35,44,23,53,64,50,60,64,246],"other":[29,65,127,120,116,116,134,151,142,132,62,88,87,124,341,178,180,192,230,293,233,243,342],"collected_at":"2026-12-07T10:53:52Z"}
+    </script>
     <script type="application/json" id="open-pr-stock-data">
-    {"months":["2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09"],"open":[173,170,181,198,199,205,197,224,233,273,316,337,362,374,402,440,448,508,565,501,489,536,566,588,605,621,346,295,219,162,87,71,68],"current":{"open":72,"drafts":57,"collected_at":"2026-10-05T17:32:56Z"}}
+    {"months":["2024-01","2024-02","2024-03","2024-04","2024-05","2024-06","2024-07","2024-08","2024-09","2024-10","2024-11","2024-12","2025-01","2025-02","2025-03","2025-04","2025-05","2025-06","2025-07","2025-08","2025-09","2025-10","2025-11","2025-12","2026-01","2026-02","2026-03","2026-04","2026-05","2026-06","2026-07","2026-08","2026-09","2026-10","2026-11"],"open":[173,170,181,198,199,205,197,224,233,273,316,337,362,374,402,440,448,508,565,501,490,537,567,590,607,628,353,307,235,185,108,87,67,63,75],"current":{"open":75,"drafts":49,"collected_at":"2026-12-07T10:52:17Z"}}
     </script>
     <script type="application/json" id="historical-chart-data">
     {
@@ -2196,9 +2249,44 @@
                 });
             }
             document.querySelectorAll('[data-credit-view]').forEach(button => button.addEventListener('click', () => showCreditView(button.dataset.creditView)));
+            const merges = JSON.parse(document.getElementById('monthly-merge-data').textContent);
+            const mergeSvg = document.getElementById('monthly-merges-svg');
+            mergeSvg.setAttribute('aria-label', 'Merged PRs per month, all target branches, zero to 600 scale: ' + merges.months.map((month, index) => `${month}: ${merges.main[index] + merges.other[index]} (${merges.main[index]} into main)`).join('; ') + '.');
+            const mergeY = value => 275 - value / 600 * 245;
+            const slot = 940 / merges.months.length;
+            function mergeElement(tag, attributes, text) {
+                const node = document.createElementNS('http://www.w3.org/2000/svg', tag);
+                Object.entries(attributes).forEach(([key, value]) => node.setAttribute(key, value));
+                if (text !== undefined) node.textContent = text;
+                mergeSvg.appendChild(node);
+                return node;
+            }
+            [0, 100, 200, 300, 400, 500, 600].forEach(value => {
+                mergeElement('line', {x1:65,x2:1005,y1:mergeY(value),y2:mergeY(value),class:'axis'});
+                mergeElement('text', {x:52,y:mergeY(value)+6,'text-anchor':'end'}, value);
+            });
+            const maxPrevious = Math.max(...merges.months.map((month, index) => month < '2026-01' ? merges.main[index] + merges.other[index] : 0));
+            mergeElement('line', {x1:65,x2:1005,y1:mergeY(maxPrevious),y2:mergeY(maxPrevious),stroke:'var(--text-muted)','stroke-dasharray':'6 6','stroke-width':1.5});
+            mergeElement('text', {x:70,y:mergeY(maxPrevious)-6,'font-size':13}, `best 2025 month: ${maxPrevious}`);
+            merges.months.forEach((month, index) => {
+                const total = merges.main[index] + merges.other[index];
+                const x = 65 + index * slot + slot * 0.15;
+                const w = slot * 0.7;
+                const main = mergeElement('rect', {x, y:mergeY(merges.main[index]), width:w, height:275 - mergeY(merges.main[index]), fill:'var(--brand-purple)','data-month':month,'data-value':merges.main[index]});
+                const other = mergeElement('rect', {x, y:mergeY(total), width:w, height:mergeY(merges.main[index]) - mergeY(total), fill:'#B9A6EE','data-month':month,'data-value':merges.other[index]});
+                [main, other].forEach(rect => {
+                    const title = document.createElementNS('http://www.w3.org/2000/svg', 'title');
+                    title.textContent = `${month}: ${total} merged (${merges.main[index]} main, ${merges.other[index]} other branches)`;
+                    rect.appendChild(title);
+                });
+                if (month >= '2026-06') mergeElement('text', {x:x + w / 2,y:mergeY(total)-6,'text-anchor':'middle','font-weight':800,'font-size':13}, total);
+                if (index % 3 === 0 || index === merges.months.length - 1 && index % 3 > 1) mergeElement('text', {x:x + w / 2,y:300,'text-anchor':'middle','font-size':13}, month);
+            });
+            const junIndex = merges.months.indexOf('2026-06');
+            mergeElement('text', {x:65 + junIndex * slot + slot * 0.5,y:322,'text-anchor':'middle','font-size':13,'font-weight':700,fill:'var(--brand-purple)'}, '▲ Jun 2026: ≈99% AI-assisted');
             const stock = JSON.parse(document.getElementById('open-pr-stock-data').textContent);
             const stockSvg = document.getElementById('open-pr-history-svg');
-            stockSvg.setAttribute('aria-label', 'Month-end open PR stock, zero to 700 scale: ' + stock.months.map((month, index) => `${month}: ${stock.open[index]}`).join('; ') + '. Current October snapshot excluded.');
+            stockSvg.setAttribute('aria-label', 'Month-end open PR stock, zero to 700 scale: ' + stock.months.map((month, index) => `${month}: ${stock.open[index]}`).join('; ') + '. Current December snapshot excluded.');
             const stockX = index => 65 + index * 940 / (stock.months.length - 1);
             const stockY = value => 275 - value / 700 * 245;
             function stockElement(tag, attributes, text) {
@@ -2335,7 +2423,7 @@
                 document.getElementById('history-summary-table').appendChild(row);
             });
             const mainOrder = [
-                'slide1', 'evidence', 'coding-share', 'open-pr-history',
+                'slide1', 'transition-summary', 'monthly-merges-all-branches', 'evidence', 'coding-share', 'open-pr-history',
                 'compare-merges', 'compare-community', 'compare-community-speed', 'compare-closures', 'compare-decisions', 'compare-backlog',
                 'historical-growth', 'historical-monthly', 'historical-community', 'historical-timing',
                 'community-volume', 'community-timing', 'merge-activity', 'terminal-decisions', 'ownership',

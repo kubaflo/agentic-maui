@@ -283,7 +283,7 @@ def collect():
             "Every accessible PR reopened after the first cutoff must be currently open or have its latest closure after that cutoff; those candidate cohorts are scanned.",
             "Closed/reopened/merged timelines are replayed for reopened candidates to correct intervals that the latest-terminal baseline incorrectly treats as continuously open.",
             "Reopened candidates use filtered ReopenedEvent nodes, not timelineItems.totalCount: GitHub's totalCount includes unrelated timeline activity despite the itemTypes filter.",
-            "Transition events exactly at the next-month boundary are excluded; October's current value is a separate partial-month snapshot, not October month-end.",
+            "Transition events exactly at the next-month boundary are excluded; The current value is a separate partial-month snapshot, not a month-end value.",
             "Historical values are reconstructed from currently accessible public PR records. Deleted/inaccessible records are unavailable; collection is not a transactional historical database snapshot.",
             "All open PRs are counted, including drafts and approved items awaiting other action. This is open queue size, not an exact number still requiring a code review.",
             "Changes after collection can change today's count. No causal AI attribution is measured by this series.",
@@ -292,9 +292,12 @@ def collect():
 
 
 def main():
+    global LAST_MONTH
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--output", type=Path, required=True)
+    parser.add_argument("--last-month", default=f"{LAST_MONTH[0]}-{LAST_MONTH[1]:02d}", help="Last complete month, YYYY-MM")
     args = parser.parse_args()
+    LAST_MONTH = tuple(int(part) for part in args.last_month.split("-"))
     snapshot = collect()
     args.output.write_text(json.dumps(snapshot, indent=2, ensure_ascii=False) + "\n")
     print(json.dumps({
