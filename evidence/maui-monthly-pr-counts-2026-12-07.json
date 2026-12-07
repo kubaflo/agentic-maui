@@ -1,0 +1,290 @@
+{
+  "repository": "dotnet/maui",
+  "collected_at": "2026-12-07T10:53:52Z",
+  "monthly": [
+    {
+      "month": "2024-01",
+      "range": "2024-01-01..2024-01-31",
+      "merged_prs": 135,
+      "merged_prs_base_main": 82,
+      "merged_prs_other_bases": 53,
+      "opened_prs": 200
+    },
+    {
+      "month": "2024-02",
+      "range": "2024-02-01..2024-02-29",
+      "merged_prs": 193,
+      "merged_prs_base_main": 111,
+      "merged_prs_other_bases": 82,
+      "opened_prs": 237
+    },
+    {
+      "month": "2024-03",
+      "range": "2024-03-01..2024-03-31",
+      "merged_prs": 140,
+      "merged_prs_base_main": 79,
+      "merged_prs_other_bases": 61,
+      "opened_prs": 182
+    },
+    {
+      "month": "2024-04",
+      "range": "2024-04-01..2024-04-30",
+      "merged_prs": 134,
+      "merged_prs_base_main": 76,
+      "merged_prs_other_bases": 58,
+      "opened_prs": 178
+    },
+    {
+      "month": "2024-05",
+      "range": "2024-05-01..2024-05-31",
+      "merged_prs": 133,
+      "merged_prs_base_main": 98,
+      "merged_prs_other_bases": 35,
+      "opened_prs": 170
+    },
+    {
+      "month": "2024-06",
+      "range": "2024-06-01..2024-06-30",
+      "merged_prs": 150,
+      "merged_prs_base_main": 89,
+      "merged_prs_other_bases": 61,
+      "opened_prs": 204
+    },
+    {
+      "month": "2024-07",
+      "range": "2024-07-01..2024-07-31",
+      "merged_prs": 153,
+      "merged_prs_base_main": 85,
+      "merged_prs_other_bases": 68,
+      "opened_prs": 198
+    },
+    {
+      "month": "2024-08",
+      "range": "2024-08-01..2024-08-31",
+      "merged_prs": 167,
+      "merged_prs_base_main": 92,
+      "merged_prs_other_bases": 75,
+      "opened_prs": 256
+    },
+    {
+      "month": "2024-09",
+      "range": "2024-09-01..2024-09-30",
+      "merged_prs": 122,
+      "merged_prs_base_main": 73,
+      "merged_prs_other_bases": 49,
+      "opened_prs": 168
+    },
+    {
+      "month": "2024-10",
+      "range": "2024-10-01..2024-10-31",
+      "merged_prs": 201,
+      "merged_prs_base_main": 82,
+      "merged_prs_other_bases": 119,
+      "opened_prs": 285
+    },
+    {
+      "month": "2024-11",
+      "range": "2024-11-01..2024-11-30",
+      "merged_prs": 119,
+      "merged_prs_base_main": 88,
+      "merged_prs_other_bases": 31,
+      "opened_prs": 195
+    },
+    {
+      "month": "2024-12",
+      "range": "2024-12-01..2024-12-31",
+      "merged_prs": 148,
+      "merged_prs_base_main": 118,
+      "merged_prs_other_bases": 30,
+      "opened_prs": 208
+    },
+    {
+      "month": "2025-01",
+      "range": "2025-01-01..2025-01-31",
+      "merged_prs": 150,
+      "merged_prs_base_main": 121,
+      "merged_prs_other_bases": 29,
+      "opened_prs": 224
+    },
+    {
+      "month": "2025-02",
+      "range": "2025-02-01..2025-02-28",
+      "merged_prs": 212,
+      "merged_prs_base_main": 147,
+      "merged_prs_other_bases": 65,
+      "opened_prs": 273
+    },
+    {
+      "month": "2025-03",
+      "range": "2025-03-01..2025-03-31",
+      "merged_prs": 210,
+      "merged_prs_base_main": 83,
+      "merged_prs_other_bases": 127,
+      "opened_prs": 306
+    },
+    {
+      "month": "2025-04",
+      "range": "2025-04-01..2025-04-30",
+      "merged_prs": 171,
+      "merged_prs_base_main": 51,
+      "merged_prs_other_bases": 120,
+      "opened_prs": 237
+    },
+    {
+      "month": "2025-05",
+      "range": "2025-05-01..2025-05-31",
+      "merged_prs": 164,
+      "merged_prs_base_main": 48,
+      "merged_prs_other_bases": 116,
+      "opened_prs": 219
+    },
+    {
+      "month": "2025-06",
+      "range": "2025-06-01..2025-06-30",
+      "merged_prs": 174,
+      "merged_prs_base_main": 58,
+      "merged_prs_other_bases": 116,
+      "opened_prs": 301
+    },
+    {
+      "month": "2025-07",
+      "range": "2025-07-01..2025-07-31",
+      "merged_prs": 171,
+      "merged_prs_base_main": 37,
+      "merged_prs_other_bases": 134,
+      "opened_prs": 321
+    },
+    {
+      "month": "2025-08",
+      "range": "2025-08-01..2025-08-31",
+      "merged_prs": 192,
+      "merged_prs_base_main": 41,
+      "merged_prs_other_bases": 151,
+      "opened_prs": 241
+    },
+    {
+      "month": "2025-09",
+      "range": "2025-09-01..2025-09-30",
+      "merged_prs": 184,
+      "merged_prs_base_main": 42,
+      "merged_prs_other_bases": 142,
+      "opened_prs": 245
+    },
+    {
+      "month": "2025-10",
+      "range": "2025-10-01..2025-10-31",
+      "merged_prs": 175,
+      "merged_prs_base_main": 43,
+      "merged_prs_other_bases": 132,
+      "opened_prs": 311
+    },
+    {
+      "month": "2025-11",
+      "range": "2025-11-01..2025-11-30",
+      "merged_prs": 195,
+      "merged_prs_base_main": 133,
+      "merged_prs_other_bases": 62,
+      "opened_prs": 314
+    },
+    {
+      "month": "2025-12",
+      "range": "2025-12-01..2025-12-31",
+      "merged_prs": 137,
+      "merged_prs_base_main": 49,
+      "merged_prs_other_bases": 88,
+      "opened_prs": 236
+    },
+    {
+      "month": "2026-01",
+      "range": "2026-01-01..2026-01-31",
+      "merged_prs": 176,
+      "merged_prs_base_main": 89,
+      "merged_prs_other_bases": 87,
+      "opened_prs": 285
+    },
+    {
+      "month": "2026-02",
+      "range": "2026-02-01..2026-02-28",
+      "merged_prs": 199,
+      "merged_prs_base_main": 75,
+      "merged_prs_other_bases": 124,
+      "opened_prs": 283
+    },
+    {
+      "month": "2026-03",
+      "range": "2026-03-01..2026-03-31",
+      "merged_prs": 376,
+      "merged_prs_base_main": 35,
+      "merged_prs_other_bases": 341,
+      "opened_prs": 270
+    },
+    {
+      "month": "2026-04",
+      "range": "2026-04-01..2026-04-30",
+      "merged_prs": 222,
+      "merged_prs_base_main": 44,
+      "merged_prs_other_bases": 178,
+      "opened_prs": 267
+    },
+    {
+      "month": "2026-05",
+      "range": "2026-05-01..2026-05-31",
+      "merged_prs": 203,
+      "merged_prs_base_main": 23,
+      "merged_prs_other_bases": 180,
+      "opened_prs": 221
+    },
+    {
+      "month": "2026-06",
+      "range": "2026-06-01..2026-06-30",
+      "merged_prs": 245,
+      "merged_prs_base_main": 53,
+      "merged_prs_other_bases": 192,
+      "opened_prs": 269
+    },
+    {
+      "month": "2026-07",
+      "range": "2026-07-01..2026-07-31",
+      "merged_prs": 294,
+      "merged_prs_base_main": 64,
+      "merged_prs_other_bases": 230,
+      "opened_prs": 391
+    },
+    {
+      "month": "2026-08",
+      "range": "2026-08-01..2026-08-31",
+      "merged_prs": 343,
+      "merged_prs_base_main": 50,
+      "merged_prs_other_bases": 293,
+      "opened_prs": 529
+    },
+    {
+      "month": "2026-09",
+      "range": "2026-09-01..2026-09-30",
+      "merged_prs": 293,
+      "merged_prs_base_main": 60,
+      "merged_prs_other_bases": 233,
+      "opened_prs": 513
+    },
+    {
+      "month": "2026-10",
+      "range": "2026-10-01..2026-10-31",
+      "merged_prs": 307,
+      "merged_prs_base_main": 64,
+      "merged_prs_other_bases": 243,
+      "opened_prs": 451
+    },
+    {
+      "month": "2026-11",
+      "range": "2026-11-01..2026-11-30",
+      "merged_prs": 588,
+      "merged_prs_base_main": 246,
+      "merged_prs_other_bases": 342,
+      "opened_prs": 810
+    }
+  ],
+  "methodology": [
+    "UTC calendar-month GitHub search counts across all branches; merged by merge date, opened by creation date. All PR types (community, team, bots).",
+    "merged_prs counts every target branch (main, net11, inflight/*, candidate/*, release/*); merged_prs_base_main is the base:main subset."
+  ]
+}
